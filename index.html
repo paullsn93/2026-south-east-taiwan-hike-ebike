@@ -1,0 +1,2128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0369a1" />
+  <title>2026 南國山海 × 花東電輔單車 5 天 4 夜｜里龍山・墾丁・池上・台23</title>
+  <meta name="description" content="2026/12/14–12/18 避雨轉戰南台灣與花東！里龍山、大山母山、墾丁順時針順風環線、池上兩鐵、台23東富公路、太平洋台11順風回台東完整手機導覽。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-soft: #eef5f4;
+      --border: #dde6e5;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --primary: #0369a1;
+      --primary-bg: rgba(3, 105, 161, 0.1);
+      --accent: #15803d;
+      --accent-bg: rgba(21, 128, 61, 0.11);
+      --amber: #c2410c;
+      --amber-bg: rgba(234, 88, 12, 0.12);
+      --rose: #be123c;
+      --rose-bg: rgba(190, 18, 60, 0.11);
+      --emerald: #047857;
+      --emerald-bg: rgba(16, 185, 129, 0.13);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --hero-grad: linear-gradient(135deg, #0c4a6e 0%, #0369a1 45%, #15803d 100%);
+      --bottom-nav-h: 66px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b111d;
+      --surface: #131d2f;
+      --surface-soft: #1a273d;
+      --border: #263651;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-subtle: #94a3b8;
+      --primary: #38bdf8;
+      --primary-bg: rgba(56, 189, 248, 0.14);
+      --accent: #4ade80;
+      --accent-bg: rgba(74, 222, 128, 0.14);
+      --amber: #fb923c;
+      --amber-bg: rgba(251, 146, 60, 0.16);
+      --rose: #fb7185;
+      --rose-bg: rgba(251, 113, 133, 0.16);
+      --emerald: #34d399;
+      --emerald-bg: rgba(52, 211, 153, 0.16);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+      --hero-grad: linear-gradient(135deg, #082f49 0%, #075985 48%, #14532d 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 15.5px;
+      touch-action: manipulation;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .num {
+      font-family: "Outfit", "Noto Sans TC", sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sticky Top Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(246, 248, 247, 0.88);
+      border-bottom: 1px solid var(--border);
+    }
+
+    [data-theme="dark"] .navbar {
+      background: rgba(11, 17, 29, 0.88);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.68rem 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: var(--text);
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--hero-grad);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .nav-links a {
+      padding: 0.42rem 0.76rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--primary-bg);
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      min-height: 38px;
+      padding: 0.38rem 0.72rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.32rem;
+      transition: transform 0.15s, border-color 0.2s;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: var(--hero-grad);
+      color: #fff;
+      padding: 3.3rem 1.15rem 4rem;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(251, 146, 60, 0.28), transparent 36%),
+        radial-gradient(circle at 12% 86%, rgba(74, 222, 128, 0.24), transparent 42%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.7rem, 5vw, 2.95rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
+      margin-bottom: 0.82rem;
+    }
+
+    .hero-sub {
+      max-width: 740px;
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 1.45rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.9rem;
+    }
+
+    .btn-primary,
+    .btn-ghost {
+      min-height: 46px;
+      padding: 0.65rem 1.15rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.42rem;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #0c4a6e;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.24);
+      text-decoration: none;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.8rem;
+    }
+
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 0.9rem 1rem;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 0.18rem;
+    }
+
+    .kpi-value {
+      font-size: 1.4rem;
+      font-weight: 800;
+      line-height: 1.22;
+    }
+
+    .kpi-note {
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.86);
+      margin-top: 0.18rem;
+    }
+
+    /* Main */
+    main {
+      max-width: 1120px;
+      margin: -1.75rem auto 4rem;
+      padding: 0 1.15rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+      scroll-margin-top: 74px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.22rem, 3.2vw, 1.45rem);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.48rem;
+    }
+
+    .section-desc {
+      font-size: 0.88rem;
+      color: var(--text-subtle);
+      margin-top: 0.15rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      padding: 1.35rem;
+    }
+
+    /* Quick Strategy Strip */
+    .quick-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .strip-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.9rem 1rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.86rem;
+    }
+
+    .strip-ico {
+      font-size: 1.28rem;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .strip-item strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 0.14rem;
+    }
+
+    .strip-item span {
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    /* Overview Day Cards Carousel */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.78rem;
+    }
+
+    .ov-col {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.95rem 0.85rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      transition: transform 0.18s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .ov-col:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ov-day {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.18rem;
+    }
+
+    .ov-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      line-height: 1.38;
+    }
+
+    .ov-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .ov-pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      width: fit-content;
+    }
+
+    /* Day Filter Tabs */
+    .day-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      min-height: 40px;
+      padding: 0.45rem 0.92rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(3, 105, 161, 0.25);
+    }
+
+    [data-theme="dark"] .tab-btn.active {
+      color: #0b111d;
+    }
+
+    /* Day Cards */
+    .days-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .day-card.hidden {
+      display: none;
+    }
+
+    .day-header {
+      padding: 1.15rem 1.35rem;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .day-card.collapsed .day-header {
+      border-bottom: none;
+    }
+
+    .day-card.collapsed .day-body {
+      display: none;
+    }
+
+    .day-header-main {
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .day-kicker {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .day-title {
+      font-size: clamp(1.04rem, 2.8vw, 1.22rem);
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .chevron-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      transition: transform 0.2s ease;
+    }
+
+    .day-card.collapsed .chevron-btn {
+      transform: rotate(-90deg);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.26rem;
+      padding: 0.24rem 0.62rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--primary-bg);
+      color: var(--primary);
+    }
+
+    .badge.green {
+      background: var(--accent-bg);
+      color: var(--accent);
+    }
+
+    .badge.emerald {
+      background: var(--emerald-bg);
+      color: var(--emerald);
+    }
+
+    .badge.amber {
+      background: var(--amber-bg);
+      color: var(--amber);
+    }
+
+    .badge.rose {
+      background: var(--rose-bg);
+      color: var(--rose);
+    }
+
+    .day-body {
+      padding: 1.25rem 1.35rem;
+      display: grid;
+      grid-template-columns: 1.48fr 1fr;
+      gap: 1.35rem;
+    }
+
+    /* Weather Banner */
+    .weather-banner {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(3, 105, 161, 0.07), rgba(21, 128, 61, 0.07));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .weather-banner.wind {
+      background: linear-gradient(135deg, rgba(234, 88, 12, 0.09), rgba(3, 105, 161, 0.07));
+      border-color: rgba(234, 88, 12, 0.28);
+    }
+
+    .weather-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+
+    .weather-ico {
+      font-size: 1.55rem;
+      line-height: 1.15;
+      flex-shrink: 0;
+    }
+
+    .weather-info {
+      font-size: 0.87rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .weather-info strong {
+      color: var(--text);
+    }
+
+    .weather-temp {
+      display: inline-block;
+      font-family: "Outfit", "Noto Sans TC", sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 0.08rem 0.5rem;
+      border-radius: 999px;
+      background: var(--primary-bg);
+      color: var(--primary);
+      margin-left: 0.3rem;
+      vertical-align: middle;
+    }
+
+    .weather-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+
+    .cwa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.35rem 0.68rem;
+      min-height: 36px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary) !important;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      white-space: nowrap;
+      transition: border-color 0.18s, transform 0.15s;
+    }
+
+    .cwa-pill:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Timeline */
+    .timeline {
+      list-style: none;
+      position: relative;
+      padding-left: 1.3rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline li {
+      position: relative;
+      margin-bottom: 0.85rem;
+      font-size: 0.94rem;
+    }
+
+    .timeline li:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -1.3rem;
+      top: 0.48rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 3px solid var(--primary);
+    }
+
+    .tl-time {
+      display: inline-block;
+      font-family: "Outfit", sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--primary);
+      background: var(--primary-bg);
+      padding: 0.08rem 0.45rem;
+      border-radius: 6px;
+      margin-right: 0.4rem;
+    }
+
+    .day-side {
+      display: flex;
+      flex-direction: column;
+      gap: 0.82rem;
+    }
+
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 0.88rem 0.98rem;
+      font-size: 0.87rem;
+      border-left: 4px solid var(--primary);
+      background: var(--surface-soft);
+    }
+
+    .callout.warn {
+      border-left-color: var(--amber);
+      background: var(--amber-bg);
+    }
+
+    .callout.tip {
+      border-left-color: var(--accent);
+      background: var(--accent-bg);
+    }
+
+    .callout-title {
+      font-weight: 800;
+      margin-bottom: 0.24rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      width: 100%;
+      min-height: 46px;
+      padding: 0.68rem 1rem;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none !important;
+      transition: opacity 0.18s, transform 0.15s;
+    }
+
+    [data-theme="dark"] .action-btn {
+      color: #0b111d !important;
+    }
+
+    .action-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .action-btn.gpx {
+      background: var(--accent);
+    }
+
+    .action-btn.amber {
+      background: var(--amber);
+      color: #ffffff !important;
+    }
+
+    /* Train Box */
+    .train-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      margin-top: 0.45rem;
+    }
+
+    .train-table th,
+    .train-table td {
+      padding: 0.5rem 0.45rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .train-table th {
+      color: var(--text-subtle);
+      font-size: 0.76rem;
+    }
+
+    /* Stays Cards */
+    .stays-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .stay-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 16px;
+      padding: 1.15rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .stay-card.wife {
+      border-top-color: var(--accent);
+    }
+
+    .stay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .stay-date {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .stay-card.wife .stay-date {
+      color: var(--accent);
+    }
+
+    .hotel-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .hotel-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.72rem 0.85rem;
+      font-size: 0.86rem;
+      line-height: 1.52;
+    }
+
+    .hotel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.2rem;
+    }
+
+    .hotel-head strong {
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .hotel-price {
+      font-family: "Outfit", "Noto Sans TC", sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--emerald);
+    }
+
+    .hotel-item p {
+      color: var(--text-muted);
+      font-size: 0.83rem;
+    }
+
+    /* GPX & Playbook Grid */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .guide-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .guide-card h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.42rem;
+    }
+
+    .guide-card ul {
+      padding-left: 1.15rem;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    .guide-card li {
+      margin-bottom: 0.44rem;
+    }
+
+    /* Interactive Gear Checklist */
+    .progress-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1.15rem;
+      flex-wrap: wrap;
+    }
+
+    .progress-track {
+      flex: 1;
+      min-width: 180px;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #0369a1, #15803d);
+      transition: width 0.25s ease;
+    }
+
+    .progress-text {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .gear-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .gear-group {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+    }
+
+    .gear-group h3 {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin-bottom: 0.62rem;
+      display: flex;
+      align-items: center;
+      gap: 0.38rem;
+    }
+
+    .gear-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+
+    .gear-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.62rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+      padding: 0.4rem 0.48rem;
+      border-radius: 10px;
+      transition: background 0.15s;
+    }
+
+    .gear-item:hover {
+      background: var(--surface);
+    }
+
+    .gear-item input[type="checkbox"] {
+      margin-top: 0.24rem;
+      width: 19px;
+      height: 19px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .gear-item.checked span {
+      text-decoration: line-through;
+      color: var(--text-subtle);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 1.85rem 1.15rem 2.2rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-subtle);
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.95rem;
+      margin-bottom: 0.6rem;
+      font-weight: 700;
+    }
+
+    /* Mobile Bottom Tab Bar */
+    .mobile-bottom-nav {
+      display: none;
+    }
+
+    @media (max-width: 920px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .quick-strip,
+      .day-body,
+      .stays-grid,
+      .guide-grid,
+      .gear-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px));
+      }
+
+      .nav-links,
+      .print-btn {
+        display: none;
+      }
+
+      .hero {
+        padding: 2rem 1rem 3rem;
+      }
+
+      .hero-sub {
+        font-size: 0.93rem;
+      }
+
+      .hero-cta-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.55rem;
+      }
+
+      .kpi-value {
+        font-size: 1.28rem;
+      }
+
+      main {
+        padding: 0 0.9rem;
+        margin-top: -1.4rem;
+      }
+
+      .card {
+        padding: 1rem;
+      }
+
+      /* Horizontal Snap Carousel for 5-Day Overview */
+      .overview-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 0.7rem;
+        padding-bottom: 0.35rem;
+        scrollbar-width: none;
+      }
+
+      .overview-grid::-webkit-scrollbar {
+        display: none;
+      }
+
+      .ov-col {
+        flex: 0 0 74%;
+        scroll-snap-align: start;
+      }
+
+      /* Single-Row Scrollable Day Tabs */
+      .day-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        padding-bottom: 0.35rem;
+        margin-left: -0.9rem;
+        margin-right: -0.9rem;
+        padding-left: 0.9rem;
+        padding-right: 0.9rem;
+        scrollbar-width: none;
+      }
+
+      .day-tabs::-webkit-scrollbar {
+        display: none;
+      }
+
+      .tab-btn {
+        scroll-snap-align: center;
+      }
+
+      .day-header,
+      .day-body {
+        padding: 1rem;
+      }
+
+      .mobile-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid var(--border);
+        padding: 0.4rem 0.25rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.08);
+      }
+
+      [data-theme="dark"] .mobile-bottom-nav {
+        background: rgba(19, 29, 47, 0.95);
+        box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.42);
+      }
+
+      .mobile-bottom-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.12rem;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--text-subtle);
+        padding: 0.22rem 0;
+        border-radius: 10px;
+        text-decoration: none !important;
+      }
+
+      .mobile-bottom-nav a .m-ico {
+        font-size: 1.18rem;
+        line-height: 1.2;
+      }
+
+      .mobile-bottom-nav a.active {
+        color: var(--primary);
+        background: var(--primary-bg);
+      }
+    }
+
+    @media print {
+      .navbar, .day-tabs, .icon-btn, .hero-cta-row, .mobile-bottom-nav, .chevron-btn {
+        display: none !important;
+      }
+      .day-card.hidden {
+        display: block !important;
+      }
+      .day-card.collapsed .day-body {
+        display: grid !important;
+      }
+      body {
+        background: #fff;
+        color: #000;
+        padding-bottom: 0;
+      }
+      .card, .day-card, .guide-card, .stay-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">⛰️</span>
+        <span>2026 南國山海 × 花東單車</span>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="#overview" data-nav="overview">總覽</a>
+        <a href="#itinerary" data-nav="itinerary">每日行程</a>
+        <a href="#stays" data-nav="stays">補助住宿</a>
+        <a href="#playbook" data-nav="playbook">GPX＆兩鐵</a>
+        <a href="#gear" data-nav="gear">裝備清單</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" title="切換深淺色">🌙 深色</button>
+        <button class="icon-btn print-btn" type="button" onclick="window.print()" title="列印或存為 PDF">🖨️ 列印</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-pills">
+        <span class="hero-pill">📅 2026/12/14 (一) – 12/18 (五)</span>
+        <span class="hero-pill">⛰️ 雙小百岳 × ⚡ 電輔折疊車（每人雙電）</span>
+        <span class="hero-pill">🚆 免攜車袋兩鐵區間車 × 💨 全程順風設計</span>
+      </div>
+      <h1>南國山海 × 花東雙鐵 5 天 4 夜</h1>
+      <p class="hero-sub">
+        避開北台灣濕冷陰雨，轉戰暖陽恆春半島與絕美花東！先完登里龍山與大山母山、順時針順風騎墾丁，再把汽車停妥台東火車站，搭不拆車兩鐵區間車直上池上，反轉翻越台 23 線東富公路，最後沿太平洋台 11 線全程順風溜回台東取車賦歸。
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn-primary" href="#itinerary">🗺️ 查看 5 天細部行程</a>
+        <a class="btn-ghost" href="#stays">🏨 4 晚國旅補助住宿精選</a>
+        <a class="btn-ghost" href="#playbook">📍 里龍山＆大山母山 GPX</a>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">雙小百岳健行</div>
+          <div class="kpi-value">里龍山＋大山母</div>
+          <div class="kpi-note">總計爬升 ~1,150m</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">4 天精華單車騎乘</div>
+          <div class="kpi-value num">~155 km</div>
+          <div class="kpi-note">墾丁＆台11皆採順風方向</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">國旅平日補助</div>
+          <div class="kpi-value num">拿滿 4,000 元</div>
+          <div class="kpi-note">週一–週四 4 晚全折無浪費</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">電輔續航配置</div>
+          <div class="kpi-value">每人 2 顆電池</div>
+          <div class="kpi-note">共 4 顆，台 23 穩穩過關</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Strategy Highlights -->
+    <div class="quick-strip">
+      <div class="strip-item">
+        <span class="strip-ico">💨</span>
+        <div>
+          <strong>雙順風神設計</strong>
+          <span>Day 2 墾丁走順時針（滿州→龍磐→鵝鑾鼻順落山風）；Day 5 東河→台東走台 11 往南全程順東北季風！</span>
+        </div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-ico">🚆</span>
+        <div>
+          <strong>免帶攜車袋・只搭一趟車</strong>
+          <span>車停台東車站（上限 100 元/日），Day 3 搭不拆車兩鐵區間車（10:00 或 14:23）直達池上，Day 5 直接騎回取車。</span>
+        </div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-ico">💰</span>
+        <div>
+          <strong>週一～四拿滿 4,000 補助</strong>
+          <span>本人用 12/14 四重溪(−800)＋12/15 墾丁(−1,200)；太太用 12/16 池上(−800)＋12/17 東河(−1,200)。</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: 5-Day Overview -->
+    <section id="overview">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">📊 5 天 4 夜行程總覽</h2>
+          <p class="section-desc">手機可左右滑動卡片；點擊任一天直接跳至該日時間軸、GPX 與 Google Maps 導航。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="overview-grid">
+          <div class="ov-col" onclick="jumpToDay('day1')">
+            <div>
+              <div class="ov-day">DAY 1 · 12/14 (一)</div>
+              <div class="ov-title">高雄 → 里龍山 → 四重溪泡湯</div>
+            </div>
+            <div class="ov-metrics">
+              <span>🥾 健行 ~10 km · ↑850m</span>
+              <span>🚗 開車 ~2h · ♨️ 美人湯</span>
+              <span class="ov-pill">本人第 1 晚 −800</span>
+            </div>
+          </div>
+
+          <div class="ov-col" onclick="jumpToDay('day2')">
+            <div>
+              <div class="ov-day">DAY 2 · 12/15 (二)</div>
+              <div class="ov-title">大山母山 ＋ 墾丁順時針環線</div>
+            </div>
+            <div class="ov-metrics">
+              <span>🥾 健行 3.4 km · ↑226m</span>
+              <span>🚴 單車 ~48 km · 順風</span>
+              <span class="ov-pill">本人第 2 晚 −1,200</span>
+            </div>
+          </div>
+
+          <div class="ov-col" onclick="jumpToDay('day3')">
+            <div>
+              <div class="ov-day">DAY 3 · 12/16 (三)</div>
+              <div class="ov-title">墾丁 → 台東站 → 兩鐵 → 池上</div>
+            </div>
+            <div class="ov-metrics">
+              <span>🚗 2h15m · 🚆 51 分鐘</span>
+              <span>🚴 伯朗大道慢騎 ~18 km</span>
+              <span class="ov-pill">太太第 1 晚 −800</span>
+            </div>
+          </div>
+
+          <div class="ov-col" onclick="jumpToDay('day4')">
+            <div>
+              <div class="ov-day">DAY 4 · 12/17 (四)</div>
+              <div class="ov-title">池上 → 富里 → 台 23 → 東河／都蘭</div>
+            </div>
+            <div class="ov-metrics">
+              <span>🚴 單車 55–60 km</span>
+              <span>⛰️ ↑900–1,050m · 雙電池</span>
+              <span class="ov-pill">太太第 2 晚 −1,200</span>
+            </div>
+          </div>
+
+          <div class="ov-col" onclick="jumpToDay('day5')">
+            <div>
+              <div class="ov-day">DAY 5 · 12/18 (五)</div>
+              <div class="ov-title">東河／都蘭 → 台 11 順風 → 台東 → 高雄</div>
+            </div>
+            <div class="ov-metrics">
+              <span>🚴 單車 22–35 km · 全順風</span>
+              <span>🚗 台東返高雄 ~2.5h</span>
+              <span class="ov-pill">免搭火車輕鬆收官</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Detailed Itinerary -->
+    <section id="itinerary">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🗓️ 每日細部時間軸與導航</h2>
+          <p class="section-desc">橫滑切換單日，或點擊任一天標頭收合／展開；所有按鈕皆直開手機 Google Maps 與氣象署。</p>
+        </div>
+      </div>
+
+      <div class="day-tabs" role="tablist">
+        <button class="tab-btn active" data-filter="all" type="button">全部 5 天</button>
+        <button class="tab-btn" data-filter="day1" type="button">Day 1 里龍山</button>
+        <button class="tab-btn" data-filter="day2" type="button">Day 2 墾丁環線</button>
+        <button class="tab-btn" data-filter="day3" type="button">Day 3 兩鐵池上</button>
+        <button class="tab-btn" data-filter="day4" type="button">Day 4 台23東河</button>
+        <button class="tab-btn" data-filter="day5" type="button">Day 5 台11返家</button>
+      </div>
+
+      <div class="days-stack">
+        <!-- Day 1 -->
+        <article class="day-card" id="day1" data-day="day1">
+          <div class="day-header" onclick="toggleCard(this)">
+            <div class="day-header-main">
+              <div class="day-kicker">DAY 1 · 2026/12/14 (一) · ⛰️ 恆春最高峰小百岳 × ♨️ 四重溪溫泉</div>
+              <h3 class="day-title">高雄出發 → 里龍山（北口往返）→ 四重溪泡湯賞燈海</h3>
+              <div class="badges">
+                <span class="badge">🚗 開車 1.5h + 0.5h</span>
+                <span class="badge green">🥾 10 km · ↑850m · 5–5.5h</span>
+                <span class="badge amber">⚠️ 2.2K 走低繞改道</span>
+              </div>
+            </div>
+            <span class="chevron-btn" aria-hidden="true">▼</span>
+          </div>
+          <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">☀️</span>
+                <div class="weather-info">
+                  <strong>12/14 (一) 屏東獅子／車城天候</strong><span class="weather-temp">21–27°C</span><br />
+                  晴時多雲降雨機率低，但高海拔稜線風口有落山風陣風，務必帶防風薄外套與充足飲水。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001332" target="_blank" rel="noopener">🌡️ 獅子鄉 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001323" target="_blank" rel="noopener">🌡️ 車城鄉 ↗</a>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li><span class="tl-time">06:30</span>高雄家中出發（車上備好登山裝備＋2 台電輔車與 4 顆電池）。</li>
+              <li><span class="tl-time">08:00</span>抵達<strong>鯉龍山人文紀念館停車場</strong>整裝暖身，從北登山口起登。</li>
+              <li><span class="tl-time">09:30</span>行經 <strong>2.2K 鋼構棧橋受損處</strong>：依現場指標走<strong>低繞替代路線</strong>（勿闖危橋或直走溪底），接回 <strong>2.735K 涼亭休憩區</strong>短休補給。</li>
+              <li><span class="tl-time">11:15</span>登頂<strong>里龍山（海拔 1,062m，小百岳 #80 一等三角點）</strong>，展望北大武山、太平洋與小琉球，山頂簡易午餐。</li>
+              <li><span class="tl-time">13:45</span>返抵停車場換乾淨衣物 → 開車 30 分鐘往四重溪。</li>
+              <li><span class="tl-time">15:00</span>入住<strong>四重溪溫泉飯店</strong>，泡碳酸氫鈉美人湯徹底舒緩大腿肌力，晚上逛四重溪溫泉公園冬季燈海與吃羊肉爐／大山羊肉。</li>
+            </ul>
+
+            <div class="day-side">
+              <div class="callout warn">
+                <div class="callout-title">⚠️ 里龍山 2.2K 路況與入山確認</div>
+                2.2K 棧橋基礎淘空圍封，請務必下載 <strong>2025/2026 含改道最新 GPX</strong> 搭配離線地圖；出發前也建議一眼確認<a href="https://recreation.forest.gov.tw/" target="_blank" rel="noopener">台灣山林悠遊網 ↗</a>無臨時公告。
+              </div>
+              <a class="action-btn gpx" href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E9%87%8C%E9%BE%8D%E5%B1%B1" target="_blank" rel="noopener">
+                📥 健行筆記｜下載里龍山最新 GPX（選含 2.2K 改道）
+              </a>
+              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&destination=22.1818,120.7082&travelmode=driving" target="_blank" rel="noopener">
+                🚗 Google Maps 導航｜鯉龍山人文紀念館停車場
+              </a>
+              <a class="action-btn amber" href="https://www.google.com/maps/dir/?api=1&origin=22.1818,120.7082&destination=22.0941,120.7478&travelmode=driving" target="_blank" rel="noopener">
+                ♨️ Google Maps 導航｜里龍山 → 四重溪溫泉公園
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 2 -->
+        <article class="day-card" id="day2" data-day="day2">
+          <div class="day-header" onclick="toggleCard(this)">
+            <div class="day-header-main">
+              <div class="day-kicker">DAY 2 · 2026/12/15 (二) · ⛰️ 墾丁小百岳 × 🚴 順時針順風環線</div>
+              <h3 class="day-title">上午登大山母山 → 墾丁順時針順風環線（滿州→龍磐→鵝鑾鼻）</h3>
+              <div class="badges">
+                <span class="badge green">🥾 3.4 km · ↑226m · 1.5h</span>
+                <span class="badge num">🚴 ~48 km · ↑450m</span>
+                <span class="badge amber">💨 東岸全程順落山風</span>
+              </div>
+            </div>
+            <span class="chevron-btn" aria-hidden="true">▼</span>
+          </div>
+          <div class="day-body">
+            <div class="weather-banner wind">
+              <div class="weather-main">
+                <span class="weather-ico">💨</span>
+                <div class="weather-info">
+                  <strong>12/15 (二) 恆春／墾丁天候</strong><span class="weather-temp">21–26°C</span><br />
+                  晴時多雲但東北季風較強，<strong>落山風陣風可達 6–8 級</strong>！採<strong>順時針方向</strong>讓龍磐至鵝鑾鼻海崖段變成順風推背，務必戴防風太陽眼鏡擋飛沙。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001304" target="_blank" rel="noopener">🌡️ 恆春鎮 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/OBS_Radar.html" target="_blank" rel="noopener">📡 雷達回波 ↗</a>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li><span class="tl-time">07:30</span>四重溪早餐退房，開車約 25 分鐘至南灣／大山母山登山口（近南灣渡假飯店／董氏墓園入口，停車便利）。</li>
+              <li><span class="tl-time">08:05</span><strong>攀登大山母山（海拔 325m，台灣最南小百岳 #81）</strong>：走南灣口標準往返線（約 1.5–1.8h，避開荒蕪刺藤支線），山頂 360° 俯瞰南灣、核三廠與大尖石山。</li>
+              <li><span class="tl-time">10:00</span>返抵南灣下單車，開啟<strong>墾丁小環線「順時針」順風騎乘（約 48–52 km）</strong>：南灣 → <strong>恆春老街</strong>（早午餐／綠豆蒜補給）。</li>
+              <li><span class="tl-time">11:15</span>恆春切入<strong>縣道 200（出火→滿州）</strong>：山谷段相對避風，電輔車輕鬆推進 → 抵<strong>滿州／佳樂水茶山吊橋</strong>。</li>
+              <li><span class="tl-time">12:30</span>接<strong>台 26 線東岸海景大順風</strong>：由東北往西南順落山風滑過<strong>風吹砂 → 龍磐公園 → 台灣最南點／鵝鑾鼻燈塔</strong>，視野無敵！</li>
+              <li><span class="tl-time">14:15</span>經<strong>砂島 → 船帆石 → 墾丁大街</strong>返回南灣取車 → 入住墾丁／南灣／恆春飯店（有餘裕可開車順遊車城海口港「落山風藝術季」）。</li>
+            </ul>
+
+            <div class="day-side">
+              <div class="callout warn">
+                <div class="callout-title">💨 落山風現場彈性守則</div>
+                若龍磐／風吹砂陣風強到吹偏龍頭或漫天飛沙，切勿硬騎海崖高地！改騎「南灣↔船帆石↔鵝鑾鼻」避風段即可。大山母山建議穿長袖長褲防刺藤。
+              </div>
+              <a class="action-btn gpx" href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E5%A4%A7%E5%B1%B1%E6%AF%8D%E5%B1%B1" target="_blank" rel="noopener">
+                📥 健行筆記｜下載大山母山最新 GPX（選南灣口往返）
+              </a>
+              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&origin=21.9585,120.7647&destination=21.9585,120.7647&waypoints=22.0044,120.7443|22.0216,120.8386|21.9888,120.8444|21.9531,120.8427|21.9292,120.8453|21.9022,120.8520|21.9324,120.8235|21.9452,120.7995&travelmode=bicycling" target="_blank" rel="noopener">
+                🚴 Google Maps 導航｜墾丁順時針順風小環線
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 3 -->
+        <article class="day-card" id="day3" data-day="day3">
+          <div class="day-header" onclick="toggleCard(this)">
+            <div class="day-header-main">
+              <div class="day-kicker">DAY 3 · 2026/12/16 (三) · 🚗 南迴進台東 × 🚆 免攜車袋兩鐵區間車</div>
+              <h3 class="day-title">墾丁開車 → 台東火車站停車 → 區間車直達池上 → 伯朗大道慢騎</h3>
+              <div class="badges">
+                <span class="badge">🚗 開車 ~2h15m</span>
+                <span class="badge emerald">🅿️ 台東站上限 100 元/日</span>
+                <span class="badge">🚆 兩鐵區間車 51 分鐘</span>
+              </div>
+            </div>
+            <span class="chevron-btn" aria-hidden="true">▼</span>
+          </div>
+          <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">⛅</span>
+                <div class="weather-info">
+                  <strong>12/16 (三) 台東市／池上天候</strong><span class="weather-temp">17–25°C</span><br />
+                  多雲偶有零星短暫雨，縱谷空曠田野風勢偏涼；早晚溫差明顯，傍晚騎伯朗大道務必加防風外套。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001401" target="_blank" rel="noopener">🌡️ 臺東市 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001406" target="_blank" rel="noopener">🌡️ 池上鄉 ↗</a>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li><span class="tl-time">方案 A</span><strong>早鳥爽騎版（推薦！）</strong>：<strong>07:15</strong> 墾丁開車出發 → <strong>09:30</strong> 抵台東火車站公有停車場（A/B/D 區，連停 3 天才 300 元）→ 窗口買兩鐵單車票 → 搭 <strong>4521 次區間車（10:00→10:51）</strong>抵池上！中午吃池上便當、豆皮，下午有完整 4 小時慢騎池上！</li>
+              <li><span class="tl-time">方案 B</span><strong>睡飽悠閒版</strong>：<strong>09:30</strong> 墾丁退房，沿南迴慢遊多良車站／太麻里千禧曙光公園、台東市區吃午餐 → <strong>13:50</strong> 停妥台東火車站 → 搭 <strong>4537 次區間車（14:23→15:15）</strong>抵池上（備用平日班次：4031 次區間快 15:50→16:37）。</li>
+              <li><span class="tl-time">下午</span>入住池上民宿放輕裝（將多餘登山行李鎖在台東火車站汽車上！）→ 慢騎<strong>大坡池環湖 → 伯朗大道 → 天堂路 → 金城武樹 → 錦園洗衣亭</strong>（約 15–20 km 平路）。</li>
+              <li><span class="tl-time">晚上</span>池上市區晚餐（福原豆腐店、大池豆皮店、池上飯包），<strong>記得將每人 2 顆電池（共 4 顆）全部充飽 100%！</strong></li>
+            </ul>
+
+            <div class="day-side">
+              <div class="callout tip">
+                <div class="callout-title">🚆 12/16 (三) 臺東 → 池上「不拆車兩鐵」區間車時刻</div>
+                臺東、池上皆為兩鐵開放站！人可刷悠遊卡，<strong>單車須於開車前 20 分鐘至人工窗口買兩鐵半票（46 元/車）</strong>，停放首／末節車廂（電輔車進站關電）。
+                <table class="train-table">
+                  <thead>
+                    <tr><th>車次／車種</th><th>臺東開</th><th>池上到</th><th>備註</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>4521 區間</strong></td><td class="num"><strong>10:00</strong></td><td class="num"><strong>10:51</strong></td><td>每日・早鳥首選</td></tr>
+                    <tr><td><strong>4537 區間</strong></td><td class="num"><strong>14:23</strong></td><td class="num"><strong>15:15</strong></td><td>每日・悠閒首選</td></tr>
+                    <tr><td><strong>4031 區間快</strong></td><td class="num">15:50</td><td class="num">16:37</td><td>平日週一–五開</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&origin=21.9585,120.7647&destination=22.7932,121.1232&travelmode=driving" target="_blank" rel="noopener">
+                🚗 Google Maps 導航｜墾丁 → 台東火車站停車場
+              </a>
+              <a class="action-btn gpx" href="https://www.google.com/maps/dir/?api=1&origin=23.1261,121.2194&destination=23.1261,121.2194&waypoints=23.1189,121.2298|23.0975,121.2156&travelmode=bicycling" target="_blank" rel="noopener">
+                🚴 Google Maps 導航｜池上車站 → 大坡池 → 伯朗大道
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 4 -->
+        <article class="day-card" id="day4" data-day="day4">
+          <div class="day-header" onclick="toggleCard(this)">
+            <div class="day-header-main">
+              <div class="day-kicker">DAY 4 · 2026/12/17 (四) · ⛰️ 翻越海岸山脈 × 🌿 2026 新泰源隧道首騎</div>
+              <h3 class="day-title">池上 → 富里 → 台 23 線（東富公路）→ 泰源幽谷 → 東河／都蘭</h3>
+              <div class="badges">
+                <span class="badge num">🚴 55–60 km</span>
+                <span class="badge amber">⛰️ ↑900–1,050m</span>
+                <span class="badge emerald">🔋 每人 2 顆電池穩過</span>
+                <span class="badge green">✨ 少爬 230m 反轉優勢</span>
+              </div>
+            </div>
+            <span class="chevron-btn" aria-hidden="true">▼</span>
+          </div>
+          <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">⛅</span>
+                <div class="weather-info">
+                  <strong>12/17 (四) 池上／富里 → 東河天候</strong><span class="weather-temp">17–25°C</span><br />
+                  海岸山脈午後易起霧或局部飄雨，建議 <strong>08:00 準時出發</strong>搶上午好天氣翻過花東縣界，下坡往東河注意防滑控速。
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001406" target="_blank" rel="noopener">🌡️ 池上鄉 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001510" target="_blank" rel="noopener">🌡️ 富里鄉 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001407" target="_blank" rel="noopener">🌡️ 東河鄉 ↗</a>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li><span class="tl-time">08:00</span>池上出發，沿台 9 線北上平緩熱身至<strong>花蓮富里市區（約 12 km）</strong>。</li>
+              <li><span class="tl-time">08:45</span><strong>⚠️ 富里 7-11 終極補給站</strong>：裝滿 2 壺水、買妥行動糧（飯糰／香蕉／能量膠），進入台 23 線後長達 25–30km 無超商且部分無訊號！</li>
+              <li><span class="tl-time">09:00</span>切入<strong>台 23 線（東富公路）</strong>：經豐南「小天祥」峽谷與吉哈拉艾水圳梯田景觀，全線車極少、原始清幽。</li>
+              <li><span class="tl-time">10:45</span>爬升至<strong>花東縣界最高點（海拔 ~610m）</strong>：因從海拔 250m 的縱谷起步，比東河反爬直接省 230m！建議在此前後<strong>更換第 2 顆滿電電池</strong>。</li>
+              <li><span class="tl-time">11:30</span>一路長下坡往東河（彎多路窄、雙手點煞控速！）→ 經北源、<strong>泰源幽谷</strong> → 穿越 <strong>2026/10/19 全新通車「泰源隧道（345m）」</strong>（避開舊坍方區，開前後燈）→ <strong>登仙橋</strong>看台灣獼猴 → 舊東河橋。</li>
+              <li><span class="tl-time">13:30</span>抵達<strong>東河</strong>大啖<strong>東河包子</strong>！若住宿訂在<strong>都蘭村</strong>（大推！選擇多又乾淨），沿台 11 順風再滑 12km（約 30 分鐘）即抵都蘭糖廠，輕鬆 Check-in 喝咖啡！</li>
+            </ul>
+
+            <div class="day-side">
+              <div class="callout warn">
+                <div class="callout-title">🔋 雙電池配電與路況提醒</div>
+                • 池上→富里→豐南用低中助力省電；陡坡衝縣界放心開高助力，每人 2 顆電池綽綽有餘。<br />
+                • 出發前請下載離線地圖並以「幸福公路 App」確認台 23 線當日無零星邊坡修繕交管。
+              </div>
+              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&origin=23.1261,121.2194&destination=22.9718,121.3046&waypoints=23.1786,121.2504|23.0630,121.2797|22.9905,121.2896&travelmode=bicycling" target="_blank" rel="noopener">
+                🚴 Google Maps 導航｜池上 → 富里 → 台 23 線 → 東河
+              </a>
+              <a class="action-btn gpx" href="https://www.google.com/maps/dir/?api=1&origin=22.9718,121.3046&destination=22.8744,121.2275&travelmode=bicycling" target="_blank" rel="noopener">
+                🌊 延伸段導航｜東河 → 都蘭糖廠（+12 km 順風）
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Day 5 -->
+        <article class="day-card" id="day5" data-day="day5">
+          <div class="day-header" onclick="toggleCard(this)">
+            <div class="day-header-main">
+              <div class="day-kicker">DAY 5 · 2026/12/18 (五) · 🌊 台 11 線無敵順風收官 × 🚗 賦歸高雄</div>
+              <h3 class="day-title">東河／都蘭 → 太平洋台 11 線全順風 → 台東火車站取車 → 高雄</h3>
+              <div class="badges">
+                <span class="badge num">🚴 22–35 km</span>
+                <span class="badge green">💨 全程順東北季風</span>
+                <span class="badge emerald">🚆 免再搭火車！</span>
+              </div>
+            </div>
+            <span class="chevron-btn" aria-hidden="true">▼</span>
+          </div>
+          <div class="day-body">
+            <div class="weather-banner">
+              <div class="weather-main">
+                <span class="weather-ico">🌤️</span>
+                <div class="weather-info">
+                  <strong>12/18 (五) 東河／臺東市天候</strong><span class="weather-temp">18–26°C</span><br />
+                  多雲時晴、迎風面零星雲量，吹順向東北風往南騎無敵省力，邊吹海風邊看太平洋一路溜回台東市！
+                </div>
+              </div>
+              <div class="weather-links">
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001407" target="_blank" rel="noopener">🌡️ 東河鄉 ↗</a>
+                <a class="cwa-pill" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001401" target="_blank" rel="noopener">🌡️ 臺東市 ↗</a>
+              </div>
+            </div>
+
+            <ul class="timeline">
+              <li><span class="tl-time">08:30</span>從東河（35km）或都蘭（22km）出發，<strong>沿台 11 線往南全程順東北季風推背！</strong></li>
+              <li><span class="tl-time">09:15</span>途經<strong>水往上流 → 杉原灣海水浴場 → 加路蘭海岸</strong>（大片草地與漂流木裝置藝術，必停拍照）。</li>
+              <li><span class="tl-time">10:15</span>經<strong>富岡漁港／小野柳</strong>轉進台東市區（可順接台東山海鐵馬道切回火車站，避開市區大車）。</li>
+              <li><span class="tl-time">10:45</span>返抵<strong>台東火車站停車場取車</strong>（3 天停車費約 300 元），收折 2 台電輔車上車、換乾淨衣服。</li>
+              <li><span class="tl-time">11:30</span>台東市區慶功午餐（榕樹下米苔目／卑南豬血湯／藍蜻蜓炸雞）。</li>
+              <li><span class="tl-time">12:30</span>開車走台 9 線南迴改輕鬆返高雄（約 2.5–3 小時）→ <strong>15:30 平安到家！</strong></li>
+            </ul>
+
+            <div class="day-side">
+              <div class="callout tip">
+                <div class="callout-title">🎉 完美閉環收官</div>
+                前一天若住都蘭，Day 5 只要順風騎 22km（約 1 小時出頭）就到台東火車站，完全零趕車壓力，下午 3 點半就能回到高雄家裡休息！
+              </div>
+              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&origin=22.9718,121.3046&destination=22.7932,121.1232&waypoints=22.8744,121.2275|22.8381,121.1869|22.7918,121.1924&travelmode=bicycling" target="_blank" rel="noopener">
+                🚴 Google Maps 導航｜東河 → 都蘭 → 杉原灣 → 台東火車站
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: 4-Night Stays with Subsidy -->
+    <section id="stays">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🏨 4 晚國旅補助高 CP 值住宿精選</h2>
+          <p class="section-desc">皆挑乾淨、口碑高、合法立案旅宿；<strong>訂房前請透過官網／電話直接訂，並向櫃台確認為「2026 平日國旅補助合作旅宿」</strong>（多數國際 OTA 如 Agoda/Booking 訂單不適用）。</p>
+        </div>
+      </div>
+
+      <div class="stays-grid">
+        <!-- Night 1 -->
+        <div class="stay-card">
+          <div class="stay-top">
+            <span class="stay-date">DAY 1 · 12/14 (一) · 屏東四重溪</span>
+            <span class="badge">本人第 1 晚 −800 元</span>
+          </div>
+          <ul class="hotel-list">
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>1. 四重溪洺泉溫泉旅館</strong>
+                <span class="hotel-price">原價 ~1,500–2,600 元</span>
+              </div>
+              <p>距四重溪溫泉公園走路 1 分鐘、逛燈海最方便，樸實乾淨、CP 值最高，折完 800 超便宜。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>2. 四重溪可以居民宿 (Fine Inn)</strong>
+                <span class="hotel-price">原價 ~1,800–3,000 元</span>
+              </div>
+              <p>房間整理得非常乾淨溫馨、環境安靜好睡，泡完湯徹底消除爬里龍山的疲勞。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>3. 清泉日式溫泉館</strong>
+                <span class="hotel-price">原價 ~2,500–4,500 元</span>
+              </div>
+              <p>百年老字號日式庭園名湯，碳酸氫鈉美人湯泉質頂尖、附露天風呂，預算稍高超值升級。</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Night 2 -->
+        <div class="stay-card">
+          <div class="stay-top">
+            <span class="stay-date">DAY 2 · 12/15 (二) · 恆春／南灣／墾丁</span>
+            <span class="badge emerald">本人連住第 2 晚 −1,200 元</span>
+          </div>
+          <ul class="hotel-list">
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>1. 三富大酒店 (FFF Hotel)</strong>
+                <span class="hotel-price">恆春市區 · ~2,000–3,000 元</span>
+              </div>
+              <p>老屋翻新文青質感旅店、極度乾淨評價高，位於恆春老街機能滿分，折 1,200 後 CP 值炸裂。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>2. 樂逸行旅 南灣館</strong>
+                <span class="hotel-price">南灣 · 沙灘第一排</span>
+              </div>
+              <p>正對南灣沙灘且離大山母山登山口最近！房間乾淨明亮附停車位，起終點無縫接軌。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>3. 日和灣居 (Sunshine Liv.)</strong>
+                <span class="hotel-price">南灣 · 9.5+ 超高分海景</span>
+              </div>
+              <p>純白絕美建築、大片落地窗陽台看海，乾淨度與質感封頂，趁第 2 晚補助 −1,200 住最划算！</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Night 3 -->
+        <div class="stay-card wife">
+          <div class="stay-top">
+            <span class="stay-date">DAY 3 · 12/16 (三) · 台東池上</span>
+            <span class="badge green">太太第 1 晚 −800 元</span>
+          </div>
+          <ul class="hotel-list">
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>1. 原來宿 B&amp;B (Original House)</strong>
+                <span class="hotel-price">距車站步行 6 分 · 高評價平價</span>
+              </div>
+              <p>工業風乾淨舒適、老闆熱情，附精緻在地特色無菜單早餐，推單車出站輕鬆抵達。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>2. 池上稻香文旅</strong>
+                <span class="hotel-price">近池上車站 · 新穎高 CP</span>
+              </div>
+              <p>每房配<strong>獨立洗衣機</strong>（超神！剛好把前兩天登山衣與車衣洗乾淨烘乾！）、設備極新乾淨。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>3. 米之頌民宿</strong>
+                <span class="hotel-price">距伯朗大道 1km · 田園景</span>
+              </div>
+              <p>三面大窗眺望縱谷稻田山景，環境清幽整潔，隔天一早出發往富里接台 23 線超順。</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Night 4 -->
+        <div class="stay-card wife">
+          <div class="stay-top">
+            <span class="stay-date">DAY 4 · 12/17 (四) · 台東東河／都蘭</span>
+            <span class="badge emerald">太太連住第 2 晚 −1,200 元</span>
+          </div>
+          <ul class="hotel-list">
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>1. 心適都蘭 (Comfy Inn)</strong>
+                <span class="hotel-price">都蘭村中心 · ~1,900–2,500 元</span>
+              </div>
+              <p>緊鄰都蘭糖廠，全館軟水系統＋免治馬桶、乾淨度口碑封神！折完 1,200 只要一千出頭，Day 5 又少騎 12km。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>2. 都蘭海鄰民宿 (Dulan Cove)</strong>
+                <span class="hotel-price">近鉛橋海灘 · ~2,500 元</span>
+              </div>
+              <p>訂房網長年 9.5+ 高分，細節到位、環境極淨，適合騎完台 23 線好好放鬆看海。</p>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>3. 都蘭小星民宿</strong>
+                <span class="hotel-price">~1,600 元起 · 極致省錢</span>
+              </div>
+              <p>清爽乾淨、寬敞公區與吊床庭院超 chill，單車停放方便，CP 值破表。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: GPX, Rail & Subsidy Playbook -->
+    <section id="playbook">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🧭 登山 GPX・兩鐵・補助實戰攻略</h2>
+          <p class="section-desc">行前必存連結與現場關鍵細節，點開直接用。</p>
+        </div>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3>📍 最新登山 GPX 下載指引</h3>
+          <ul>
+            <li><strong>里龍山（北口・鯉龍山人文紀念館）</strong>：<a href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E9%87%8C%E9%BE%8D%E5%B1%B1" target="_blank" rel="noopener">健行筆記最新 GPX 列表 ↗</a> — 挑選 <strong>2025/2026 年標註「鯉龍山人文紀念館」且含「2.2K 改道」</strong>之軌跡匯入離線地圖（魯地圖／Hikingbook／山林日誌）。</li>
+            <li><strong>大山母山（南灣口起登）</strong>：<a href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E5%A4%A7%E5%B1%B1%E6%AF%8D%E5%B1%B1" target="_blank" rel="noopener">健行筆記最新 GPX 列表 ↗</a> — 挑選 <strong>「南灣口起登」單純原路往返（~3.4km）</strong>，避開較荒涼多刺藤的赤牛嶺 P 型支線。</li>
+            <li><strong>步道即時公告</strong>：<a href="https://recreation.forest.gov.tw/" target="_blank" rel="noopener">台灣山林悠遊網 ↗</a>（出發前一眼確認里龍山無突發封閉）。</li>
+          </ul>
+        </div>
+
+        <div class="guide-card">
+          <h3>🚆 免攜車袋兩鐵＆停車重點</h3>
+          <ul>
+            <li><strong>台東火車站停車</strong>：公有路外停車場（A/B/D 區）<strong>每日上限 100 元</strong>（12/16–12/18 共 300 元），把登山鞋、登山杖與換洗衣物全鎖車上，騎花東極輕裝！</li>
+            <li><strong>不拆車兩鐵買票</strong>：開車前 20 分鐘至人工窗口買單車票（5 折 46 元/車），不能直接逼卡推車進站；電輔車進站須<strong>關閉電源</strong>（並依規定配合拆電池）。</li>
+            <li><strong>班次鎖定</strong>：<strong>4521 次（10:00→10:51）</strong>或 <strong>4537 次（14:23→15:15）</strong>，出發前再用「台鐵 e 訂通 App」複核一次。</li>
+          </ul>
+        </div>
+
+        <div class="guide-card">
+          <h3>💰 國旅補助拿滿 4,000 元眉角</h3>
+          <ul>
+            <li><strong>完美 4 晚接力</strong>：12/14(一) 四重溪【本人−800】→ 12/15(二) 墾丁【本人連住−1,200】→ 12/16(三) 池上【太太−800】→ 12/17(四) 東河/都蘭【太太連住−1,200】。</li>
+            <li><strong>訂房前必問</strong>：透過官網或電話訂房（避開不適用的國外訂房網），確認該飯店在<a href="https://taiwanstay.net.tw/" target="_blank" rel="noopener">台灣旅宿網 ↗</a>名單內且參與 2026 國旅平日補助。</li>
+            <li><strong>行前建檔</strong>：出發前兩人皆先上交通部觀光署系統完成身分建檔，入住帶身分證＋健保卡核銷。</li>
+          </ul>
+        </div>
+
+        <div class="guide-card">
+          <h3>⛰️ 台 23 線（東富公路）安全守則</h3>
+          <ul>
+            <li><strong>2026 新通車</strong>：39.7K 泰源隧道（345m）已於 2026/10/19 通車，避開昔日高落石區，進隧道開前後燈。</li>
+            <li><strong>補給斷層</strong>：過富里後約 25–30km 無便利商店、山區偶無訊號，必在<strong>富里 7-11 裝滿水與糧食</strong>。</li>
+            <li><strong>長下坡控煞</strong>：過 610m 縣界往東河下坡彎多路窄，行前確認煞車皮厚度，點煞控制車速防輪框過熱。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Dual-Mode Gear Checklist -->
+    <section id="gear">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🎒 登山 × 電輔單車雙棲裝備清單</h2>
+          <p class="section-desc">專為「雙小百岳 ＋ 每人雙電池 ＋ 免攜車袋 ＋ 四重溪泡湯 ＋ 落山風」量身打造，勾選自動存手機瀏覽器。</p>
+        </div>
+        <button class="icon-btn" id="resetGear" type="button">↺ 重置勾選</button>
+      </div>
+
+      <div class="card">
+        <div class="progress-bar-wrap">
+          <div class="progress-track">
+            <div class="progress-fill" id="gearProgressFill"></div>
+          </div>
+          <div class="progress-text num" id="gearProgressText">已完成 0 / 28 (0%)</div>
+        </div>
+
+        <div class="gear-grid" id="gearContainer">
+          <div class="gear-group">
+            <h3>⚡ 電輔車與雙電池核心（免攜車袋）</h3>
+            <ul class="gear-list">
+              <li><label class="gear-item"><input type="checkbox" data-id="s1" /><span>電輔折疊車 × 2（<strong>行前必檢煞車皮</strong>、胎壓、折疊扣鎖緊度）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s2" /><span><strong>電池每人 2 顆（共 4 顆）</strong>＋電池鑰匙（12/16 池上全充飽！）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s3" /><span>原廠充電器 × 2 ＋ <strong>一轉三壁插分接頭</strong>（防房間搶插座）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s4" /><span>輕量密碼鎖／鋼纜鎖（逛老街、吃包子、伯朗大道拍照用）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s5" /><span>車前包／馬鞍袋／貨架包（裝第 2 顆備用電池與 2 晚輕裝）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s6" /><span>手機防水車架 ＋ 高容量行動電源（10,000mAh+）</span></label></li>
+            </ul>
+          </div>
+
+          <div class="gear-group">
+            <h3>🥾 雙小百岳登山裝備（Day 3 鎖台東車上）</h3>
+            <ul class="gear-list">
+              <li><label class="gear-item"><input type="checkbox" data-id="s7" /><span>止滑登山鞋／越野跑鞋（里龍山 2.2K 溪谷改道防滑必備）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s8" /><span>登山杖（保護里龍山下坡膝蓋與大腿股四頭肌）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s9" /><span>登山小背包（15–25L）＋ 防刺藤長袖長褲（大山母山必備）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s10" /><span>手機預載離線地圖 App（魯地圖／Hikingbook）＋ 2 條最新 GPX</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s11" /><span>頭燈（登山安全備用）＋ 簡易拉繩防滑手套</span></label></li>
+            </ul>
+          </div>
+
+          <div class="gear-group">
+            <h3>🧥 落山風・花東防風防雨・泡湯服飾</h3>
+            <ul class="gear-list">
+              <li><label class="gear-item"><input type="checkbox" data-id="s12" /><span>防風防潑水外套（對抗恆春 6–8 級落山風與台東早晚涼意）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s13" /><span>輕量兩截式雨衣（花東偶有短暫陣雨備用）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s14" /><span><strong>防風太陽眼鏡</strong>（恆春強紫外線＋擋落山風飛沙必備！）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s15" /><span>排汗快乾短／長袖上衣 × 3 ＋ 車褲 × 2 ＋ 輕便換洗衣物</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s16" /><span><strong>泳衣、泳帽</strong>（Day 1 四重溪溫泉露天大眾池泡湯用！）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s17" /><span>魔術頭巾／防風薄手套（擋風沙與山區下坡防冷）</span></label></li>
+            </ul>
+          </div>
+
+          <div class="gear-group">
+            <h3>🔧 安全・維修・證件與荒涼補給</h3>
+            <ul class="gear-list">
+              <li><label class="gear-item"><input type="checkbox" data-id="s18" /><span>自行車安全帽（必戴）＋ 高亮前燈＆紅光尾燈（泰源隧道必備）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s19" /><span>隨身打氣筒 ＋ 小輪徑備用內胎 × 1 ＋ 挖胎棒 ＋ 六角扳手</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s20" /><span>小透明夾鏈袋 × 2 ＋ 橡皮筋（遇陣雨套住龍頭電控防水）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s21" /><span><strong>兩人身分證、健保卡</strong>（國旅補助 4,000 元核銷必備）、駕照</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s22" /><span>悠遊卡（加值）＋ 足夠現金（四重溪小吃、池上便當、東河包子）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s23" /><span>水壺 700ml × 2（里龍山＆台 23 線缺水段必備）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s24" /><span>行動糧：能量果膠、堅果、鹽糖（台 23 線 30km 無超商補給）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s25" /><span>防曬乳、護唇膏（南台灣紫外線＋強風防乾裂）、防蚊液</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s26" /><span>常備藥品、OK繃、肌樂／酸痛貼布（Day 1 爬山後救腿）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s27" /><span>防水壓縮袋／塑膠袋數個（分隔汗濕衣物與登山鞋）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s28" /><span>出發前確認：已退訂北部原訂飯店＆取消三貂嶺預約！</span></label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#top">回到頂部 ↑</a>
+      <a href="https://www.cwa.gov.tw/V8/C/W/week.html" target="_blank" rel="noopener">中央氣象署一週預報</a>
+      <a href="https://www.cwa.gov.tw/V8/C/W/OBS_Radar.html" target="_blank" rel="noopener">即時雷達回波圖</a>
+      <a href="https://tip.railway.gov.tw/" target="_blank" rel="noopener">台鐵即時時刻表</a>
+      <a href="https://taiwanstay.net.tw/" target="_blank" rel="noopener">台灣旅宿網</a>
+    </div>
+    <p>2026 南國山海 × 花東電輔單車 5 天 4 夜 · 規劃核對日期：2026/12/10 · 祝暖陽順風、平安玩得盡興！</p>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="手機快速導覽">
+    <a href="#overview" data-nav="overview" class="active"><span class="m-ico">📊</span><span>總覽</span></a>
+    <a href="#itinerary" data-nav="itinerary"><span class="m-ico">🗺️</span><span>行程</span></a>
+    <a href="#stays" data-nav="stays"><span class="m-ico">🏨</span><span>住宿</span></a>
+    <a href="#playbook" data-nav="playbook"><span class="m-ico">📍</span><span>GPX</span></a>
+    <a href="#gear" data-nav="gear"><span class="m-ico">🎒</span><span>裝備</span></a>
+  </nav>
+
+  <script>
+    // Dark / Light Theme Toggle
+    const themeBtn = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("se_tw_trip_theme");
+    if (savedTheme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeBtn.textContent = "☀️ 淺色";
+    }
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("se_tw_trip_theme", "light");
+        themeBtn.textContent = "🌙 深色";
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("se_tw_trip_theme", "dark");
+        themeBtn.textContent = "☀️ 淺色";
+      }
+    });
+
+    // Day Filter Tabs (Auto-center pill on mobile)
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const dayCards = document.querySelectorAll(".day-card");
+
+    function applyFilter(filter) {
+      tabBtns.forEach((b) => {
+        const isActive = b.dataset.filter === filter;
+        b.classList.toggle("active", isActive);
+        if (isActive && window.innerWidth <= 768) {
+          b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
+      });
+      dayCards.forEach((card) => {
+        if (filter === "all" || card.dataset.day === filter) {
+          card.classList.remove("hidden");
+          card.classList.remove("collapsed");
+        } else {
+          card.classList.add("hidden");
+        }
+      });
+    }
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+    });
+
+    window.toggleCard = function (headerEl) {
+      const card = headerEl.closest(".day-card");
+      if (card) card.classList.toggle("collapsed");
+    };
+
+    window.jumpToDay = function (dayId) {
+      applyFilter("all");
+      const el = document.getElementById(dayId);
+      if (el) {
+        el.classList.remove("collapsed");
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    };
+
+    // Scroll-Spy for Desktop & Mobile Nav
+    const sections = ["overview", "itinerary", "stays", "playbook", "gear"]
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+    const navItems = document.querySelectorAll("[data-nav]");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navItems.forEach((a) => a.classList.toggle("active", a.dataset.nav === id));
+            }
+          });
+        },
+        { rootMargin: "-25% 0px -60% 0px", threshold: 0.01 }
+      );
+      sections.forEach((sec) => observer.observe(sec));
+    }
+
+    // Interactive Gear Checklist with localStorage
+    const STORAGE_KEY = "south_east_tw_2026_gear_v1";
+    const checkboxes = document.querySelectorAll('#gearContainer input[type="checkbox"]');
+    const progressFill = document.getElementById("gearProgressFill");
+    const progressText = document.getElementById("gearProgressText");
+    const resetBtn = document.getElementById("resetGear");
+
+    function loadGearState() {
+      let state = {};
+      try {
+        state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch (e) {}
+      checkboxes.forEach((cb) => {
+        cb.checked = Boolean(state[cb.dataset.id]);
+        cb.closest(".gear-item").classList.toggle("checked", cb.checked);
+      });
+      updateProgress();
+    }
+
+    function saveGearState() {
+      const state = {};
+      checkboxes.forEach((cb) => {
+        if (cb.checked) state[cb.dataset.id] = true;
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    }
+
+    function updateProgress() {
+      const total = checkboxes.length;
+      const done = Array.from(checkboxes).filter((c) => c.checked).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      progressFill.style.width = pct + "%";
+      progressText.textContent = `已完成 ${done} / ${total} (${pct}%)`;
+    }
+
+    checkboxes.forEach((cb) => {
+      cb.addEventListener("change", () => {
+        cb.closest(".gear-item").classList.toggle("checked", cb.checked);
+        saveGearState();
+        updateProgress();
+      });
+    });
+
+    resetBtn.addEventListener("click", () => {
+      checkboxes.forEach((cb) => {
+        cb.checked = false;
+        cb.closest(".gear-item").classList.remove("checked");
+      });
+      localStorage.removeItem(STORAGE_KEY);
+      updateProgress();
+    });
+
+    loadGearState();
+  </script>
+</body>
+</html>
