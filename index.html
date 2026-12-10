@@ -937,6 +937,46 @@
       font-size: 0.83rem;
     }
 
+    .hotel-subhead {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--primary-bg);
+      padding: 0.22rem 0.6rem;
+      border-radius: 8px;
+      width: fit-content;
+      margin-top: 0.25rem;
+    }
+
+    .hotel-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.42rem;
+    }
+
+    .map-mini-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.26rem 0.62rem;
+      min-height: 32px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary) !important;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .map-mini-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-bg);
+    }
+
     /* GPX & Playbook Grid */
     .guide-grid {
       display: grid;
@@ -1461,21 +1501,22 @@
             </div>
 
             <ul class="timeline">
-              <li><span class="tl-time">06:30</span>高雄家中出發（車上備好登山裝備＋2 台電輔車與 4 顆電池）。</li>
+              <li><span class="tl-time">06:30</span>高雄家中出發（車上備好登山裝備＋2 台電輔車與 4 顆電池）；<strong>⚠️ 沿途務必先在超商（如枋山／楓港 7-11 或全家）買好登山中餐（飯糰、麵包、水與運動飲料）帶上山吃！</strong></li>
               <li><span class="tl-time">08:00</span>抵達<strong>鯉龍山人文紀念館停車場</strong>整裝暖身，從北登山口起登。</li>
               <li><span class="tl-time">09:30</span>行經 <strong>2.2K 鋼構棧橋處</strong>：走橋下方現場替代路線通過（留意溪石防滑），續行接回 <strong>2.735K 涼亭休憩區</strong>短休補給。</li>
-              <li><span class="tl-time">11:30</span>登頂<strong>里龍山（海拔 1,062m，小百岳 #80 一等三角點）</strong>，展望北大武山、太平洋與小琉球，山頂簡易午餐。</li>
+              <li><span class="tl-time">11:30</span>登頂<strong>里龍山（海拔 1,062m，小百岳 #80 一等三角點）</strong>，展望北大武山、太平洋與小琉球，於山頂／涼亭享用<strong>事先準備好的中餐</strong>。</li>
               <li><span class="tl-time">14:00</span>返抵停車場換乾淨衣物 → 開車 30 分鐘往四重溪。</li>
               <li><span class="tl-time">15:00</span>入住<strong>四重溪溫泉飯店</strong>，泡碳酸氫鈉美人湯徹底舒緩大腿肌力，晚上逛四重溪溫泉公園冬季燈海與吃羊肉爐／大山羊肉。</li>
             </ul>
 
             <div class="day-side">
               <div class="callout warn">
-                <div class="callout-title">⚠️ 里龍山 2.2K 現場注意</div>
-                2.2K 鋼構棧橋仍圍封，請走橋下方替代路線並留意防滑與安全；如遇雨天溪水上漲切勿強行通過。
+                <div class="callout-title">🍙 中餐補給＆ 2.2K 現場注意</div>
+                • <strong>山上無補給店</strong>：南下沿途先在超商買好中餐、點心與至少 1.5L 飲水帶上山吃。<br />
+                • 2.2K 鋼構棧橋仍圍封，走橋下方替代路線並留意防滑；如遇大雨溪漲切勿強行通過。
               </div>
-              <a class="action-btn gpx" href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E9%87%8C%E9%BE%8D%E5%B1%B1" target="_blank" rel="noopener">
-                📥 健行筆記｜下載里龍山最新 GPX（選含 2.2K 改道）
+              <a class="action-btn gpx" href="https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=6213386" target="_blank" rel="noopener">
+                📥 健行筆記｜下載里龍山指定 GPX（#6213386）
               </a>
               <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&destination=22.1818,120.7082&travelmode=driving" target="_blank" rel="noopener">
                 🚗 Google Maps 導航｜鯉龍山人文紀念館停車場
@@ -1738,6 +1779,9 @@
                 <span class="hotel-price">屏東縣旅館 034 號 · ~1,500–2,600 元</span>
               </div>
               <p>已確認配合國旅平日補助加碼！距溫泉公園走路 1 分鐘、逛燈海最方便，獨立湯池＋露天池，CP 值王。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E9%87%8D%E6%BA%AA%E6%B4%B3%E6%B3%89%E6%BA%AB%E6%B3%89%E6%97%85%E9%A4%A8+%E5%B1%8F%E6%9D%B1%E8%BB%8A%E5%9F%8E" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1745,6 +1789,9 @@
                 <span class="hotel-price">臺灣旅宿網合法立案 · ~1,800–3,000 元</span>
               </div>
               <p>房間極淨溫馨、環境安靜好睡、房內皆有獨立溫泉浴缸，泡完湯徹底消除爬里龍山疲勞。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E9%87%8D%E6%BA%AA%E5%8F%AF%E4%BB%A5%E5%B1%85%E6%B0%91%E5%AE%BF+%E5%B1%8F%E6%9D%B1%E8%BB%8A%E5%9F%8E" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1752,6 +1799,9 @@
                 <span class="hotel-price">臺灣旅宿網合法立案 · ~2,500–4,500 元</span>
               </div>
               <p>百年老字號日式庭園名湯，碳酸氫鈉美人湯泉質頂尖、附露天風呂，預算稍高超值升級。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E9%87%8D%E6%BA%AA%E6%B8%85%E6%B3%89%E6%97%A5%E5%BC%8F%E6%BA%AB%E6%B3%89%E9%A4%A8+%E5%B1%8F%E6%9D%B1%E8%BB%8A%E5%9F%8E" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
           </ul>
         </div>
@@ -1769,6 +1819,9 @@
                 <span class="hotel-price">屏東縣合法設計旅館 · ~2,000–3,000 元</span>
               </div>
               <p>老屋翻新文青質感旅店、極度乾淨評價高，位於恆春老街機能滿分，折 1,200 後 CP 值炸裂。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AF%8C%E5%A4%A7%E9%85%92%E5%BA%97+FFF+Hotel+%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1776,6 +1829,9 @@
                 <span class="hotel-price">屏東縣民宿 1327 號 · 南灣第一排</span>
               </div>
               <p>正對南灣沙灘且離大山母山登山口＆墾丁國小僅 5 分車程！房間乾淨明亮附停車場。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E9%80%B8%E8%A1%8C%E6%97%85+%E5%8D%97%E7%81%A3%E9%A4%A8+%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1783,6 +1839,9 @@
                 <span class="hotel-price">屏東縣民宿 982 號 · 9.5+ 超高分</span>
               </div>
               <p>純白絕美建築、大片落地窗陽台看海，乾淨度與質感封頂，趁第 2 晚補助 −1,200 住最划算！</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%92%8C%E7%81%A3%E5%B1%85+Sunshine+Liv+%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
           </ul>
         </div>
@@ -1800,6 +1859,9 @@
                 <span class="hotel-price">臺東縣民宿 1462 號 · 近車站高 CP</span>
               </div>
               <p>每房配<strong>獨立洗衣機</strong>（剛好洗前兩天登山與單車衣！）、設備極新乾淨，推單車出站輕鬆抵。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E6%B1%A0%E4%B8%8A%E7%A8%BB%E9%A6%99%E6%96%87%E6%97%85+%E5%8F%B0%E6%9D%B1%E6%B1%A0%E4%B8%8A" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1807,6 +1869,9 @@
                 <span class="hotel-price">臺東縣民宿 1231 號 · 距伯朗大道 1km</span>
               </div>
               <p>天然木質香氣裝潢＋三面大窗眺望縱谷稻田山景，環境清幽極淨，隔天北上富里接台 23 最順。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E7%B1%B3%E4%B9%8B%E9%A0%8C%E6%B0%91%E5%AE%BF+%E5%8F%B0%E6%9D%B1%E6%B1%A0%E4%B8%8A" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
@@ -1814,6 +1879,9 @@
                 <span class="hotel-price">距車站步行 6 分 · 訂前確認補助名單</span>
               </div>
               <p>工業風乾淨舒適、老闆熱情，附精緻特色無菜單早餐，訂房前先致電確認是否具補助核銷資格。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E4%BE%86%E5%AE%BF+Original+House+%E5%8F%B0%E6%9D%B1%E6%B1%A0%E4%B8%8A" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
           </ul>
         </div>
@@ -1824,27 +1892,72 @@
             <span class="stay-date">DAY 4 · 12/17 (四) · 台東東河／都蘭</span>
             <span class="badge emerald">太太連住第 2 晚 −1,200 元</span>
           </div>
+
+          <div class="hotel-subhead">📍 東河／金樽區（Day 4 騎 57 km 收工・近東河包子）</div>
           <ul class="hotel-list">
             <li class="hotel-item">
               <div class="hotel-head">
-                <strong>1. 心適都蘭民宿 (Comfy Inn)</strong>
-                <span class="hotel-price">臺東縣民宿 1970 號 · ~1,900–2,500 元</span>
+                <strong>1. 蘭花楹海景民宿 (Jacaranda House)</strong>
+                <span class="hotel-price">臺灣旅宿網合法立案 · 9.5+ 高分</span>
               </div>
-              <p>緊鄰都蘭糖廠，全館軟水系統＋免治馬桶、乾淨度口碑封神！折完 1,200 只要一千出頭，Day 5 又少騎 12km。</p>
+              <p>緊鄰東河海灘與東河市區，推窗看太平洋、環境極淨，手作早餐口碑絕佳。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E8%98%AD%E8%8A%B1%E6%A5%B9%E6%B5%B7%E6%99%AF%E6%B0%91%E5%AE%BF+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
-                <strong>2. 都蘭海鄰民宿 (Dulan Cove)</strong>
+                <strong>2. 金樽有晴月海景民宿</strong>
+                <span class="hotel-price">臺灣旅宿網合法立案 · 9.2+ 高分</span>
+              </div>
+              <p>距東河包子與金樽海灘僅數分鐘車程，設計感乾淨海景陽台房，附好評早餐與下午茶。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%A8%BD%E6%9C%89%E6%99%B4%E6%9C%88%E6%B5%B7%E6%99%AF%E6%B0%91%E5%AE%BF+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>3. 吉院子民宿</strong>
+                <span class="hotel-price">臺東縣民宿 1604 號 · ~2,200 元起</span>
+              </div>
+              <p>位於東河隆昌村、遠眺太平洋且標註<strong>自行車友善</strong>，4.8★ 清幽乾淨，折 1,200 後 CP 值超高。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%90%89%E9%99%A2%E5%AD%90%E6%B0%91%E5%AE%BF+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="hotel-subhead">🌊 都蘭區（Day 4 續滑 12 km＝69 km・隔天輕鬆騎 22 km）</div>
+          <ul class="hotel-list">
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>4. 心適都蘭民宿 (Comfy Inn)</strong>
+                <span class="hotel-price">臺東縣民宿 1970 號 · ~1,900–2,500 元</span>
+              </div>
+              <p>緊鄰都蘭糖廠，全館軟水系統＋免治馬桶、乾淨度口碑封神！折完 1,200 只要一千出頭。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E9%81%A9%E9%83%BD%E8%98%AD+Comfy+Inn+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
+            </li>
+            <li class="hotel-item">
+              <div class="hotel-head">
+                <strong>5. 都蘭海鄰民宿 (Dulan Cove)</strong>
                 <span class="hotel-price">臺東縣民宿 2247 號 · ~2,500 元</span>
               </div>
               <p>訂房網長年 9.5+ 高分，細節到位、環境極淨近海灘，適合騎完台 23 線好好放鬆看海。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E9%83%BD%E8%98%AD%E6%B5%B7%E9%84%B0%E6%B0%91%E5%AE%BF+Dulan+Cove+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
             <li class="hotel-item">
               <div class="hotel-head">
-                <strong>3. 都蘭小星民宿</strong>
+                <strong>6. 都蘭小星民宿</strong>
                 <span class="hotel-price">臺東縣民宿 2060 號 · ~1,600 元起</span>
               </div>
               <p>老宅改造美學空間、清爽乾淨、寬敞庭院超 chill，單車停放方便，CP 值破表。</p>
+              <div class="hotel-actions">
+                <a class="map-mini-btn" href="https://www.google.com/maps/search/?api=1&query=%E9%83%BD%E8%98%AD%E5%B0%8F%E6%98%9F%E6%B0%91%E5%AE%BF+%E5%8F%B0%E6%9D%B1%E6%9D%B1%E6%B2%B3" target="_blank" rel="noopener">📍 Google 地圖・評價＆電話 ↗</a>
+              </div>
             </li>
           </ul>
         </div>
@@ -1864,7 +1977,7 @@
         <div class="guide-card">
           <h3>📍 最新登山 GPX 下載指引</h3>
           <ul>
-            <li><strong>里龍山（北口・鯉龍山人文紀念館）</strong>：<a href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E9%87%8C%E9%BE%8D%E5%B1%B1" target="_blank" rel="noopener">健行筆記最新 GPX 列表 ↗</a> — 挑選 <strong>2025/2026 年標註「鯉龍山人文紀念館」且含「2.2K 改道」</strong>之軌跡匯入離線地圖（魯地圖／Hikingbook／山林日誌）。</li>
+            <li><strong>里龍山（北口・鯉龍山人文紀念館）</strong>：<a href="https://hiking.biji.co/index.php?q=trail&act=gpx_detail&id=6213386" target="_blank" rel="noopener">健行筆記指定 GPX（#6213386） ↗</a> — 匯入離線地圖（魯地圖／Hikingbook／山林日誌）搭配 2.2K 橋下替代路線。</li>
             <li><strong>大山母山（南灣口起登）</strong>：<a href="https://hiking.biji.co/index.php?q=trail&act=gpx_list&keyword=%E5%A4%A7%E5%B1%B1%E6%AF%8D%E5%B1%B1" target="_blank" rel="noopener">健行筆記最新 GPX 列表 ↗</a> — 挑選 <strong>「南灣口起登」單純原路往返（~3.4km）</strong>，避開較荒涼多刺藤的赤牛嶺 P 型支線。</li>
             <li><strong>步道即時公告</strong>：<a href="https://recreation.forest.gov.tw/" target="_blank" rel="noopener">台灣山林悠遊網 ↗</a>（出發前一眼確認里龍山無突發封閉）。</li>
           </ul>
@@ -1962,7 +2075,7 @@
               <li><label class="gear-item"><input type="checkbox" data-id="s21" /><span><strong>兩人身分證、健保卡</strong>（國旅補助 4,000 元核銷必備）、駕照</span></label></li>
               <li><label class="gear-item"><input type="checkbox" data-id="s22" /><span>悠遊卡（加值）＋ 足夠現金（四重溪小吃、池上便當、東河包子）</span></label></li>
               <li><label class="gear-item"><input type="checkbox" data-id="s23" /><span>水壺 700ml × 2（里龍山＆台 23 線缺水段必備）</span></label></li>
-              <li><label class="gear-item"><input type="checkbox" data-id="s24" /><span>行動糧：能量果膠、堅果、鹽糖（台 23 線 30km 無超商補給）</span></label></li>
+              <li><label class="gear-item"><input type="checkbox" data-id="s24" /><span><strong>Day 1 登山中餐（沿途超商先買飯糰／麵包帶上山吃）</strong>＋台 23 線行動糧／鹽糖</span></label></li>
               <li><label class="gear-item"><input type="checkbox" data-id="s25" /><span>防曬乳、護唇膏（南台灣紫外線＋強風防乾裂）、防蚊液</span></label></li>
               <li><label class="gear-item"><input type="checkbox" data-id="s26" /><span>常備藥品、OK繃、肌樂／酸痛貼布（Day 1 爬山後救腿）</span></label></li>
               <li><label class="gear-item"><input type="checkbox" data-id="s27" /><span>防水壓縮袋／塑膠袋數個（分隔汗濕衣物與登山鞋）</span></label></li>
