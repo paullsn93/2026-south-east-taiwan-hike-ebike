@@ -982,6 +982,80 @@
       background: var(--primary-bg);
     }
 
+    .tl-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      margin-left: 0.35rem;
+      padding: 0.1rem 0.52rem;
+      border-radius: 999px;
+      background: var(--primary-bg);
+      color: var(--primary) !important;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    .tl-nav-link:hover {
+      background: var(--primary);
+      color: #ffffff !important;
+    }
+
+    .route-stops-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.92rem;
+    }
+
+    .route-stops-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .route-stops-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+    }
+
+    .route-stop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      padding: 0.48rem 0.65rem;
+      min-height: 40px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text) !important;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      line-height: 1.28;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .route-stop-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-bg);
+      color: var(--primary) !important;
+    }
+
+    .route-stop-btn.full {
+      grid-column: 1 / -1;
+      justify-content: center;
+      background: var(--primary-bg);
+      border-color: rgba(3, 105, 161, 0.25);
+      color: var(--primary) !important;
+    }
+
     /* GPX & Playbook Grid */
     .guide-grid {
       display: grid;
@@ -1372,7 +1446,7 @@
         <span class="strip-ico">🚆</span>
         <div>
           <strong>免帶攜車袋・只搭一趟車</strong>
-          <span>車停台東車站（上限 100 元/日），Day 3 搭不拆車兩鐵區間車（10:00 或 14:23）直達池上，Day 5 直接騎回取車。</span>
+          <span>車停台東車站（上限 100 元/日），Day 3 沿南迴順遊後搭 14:23 的 4537 次兩鐵直達池上，Day 5 直接騎回取車。</span>
         </div>
       </div>
       <div class="strip-item">
@@ -1421,11 +1495,11 @@
           <div class="ov-col" onclick="jumpToDay('day3')">
             <div>
               <div class="ov-day">DAY 3 · 12/16 (三)</div>
-              <div class="ov-title">南灣 → 台東站 → 兩鐵 → 池上</div>
+              <div class="ov-title">南灣 → 南迴順遊 → 兩鐵 → 池上</div>
             </div>
             <div class="ov-metrics">
-              <span>🚗 ~2h20m · 🚆 51 分鐘</span>
-              <span>✅ 已訂：池上米之頌民宿</span>
+              <span>🚗 9420・金崙・太麻里・東大</span>
+              <span>🚆 4537次 14:23→15:15 · 米之頌</span>
               <span class="ov-pill">實付 1,400 元 (−800)</span>
             </div>
           </div>
@@ -1603,12 +1677,12 @@
         <article class="day-card" id="day3" data-day="day3">
           <div class="day-header" onclick="toggleCard(this)">
             <div class="day-header-main">
-              <div class="day-kicker">DAY 3 · 2026/12/16 (三) · 🚗 南迴進台東 × 🚆 免攜車袋兩鐵區間車</div>
-              <h3 class="day-title">墾丁開車 → 台東火車站停車 → 區間車直達池上 → 伯朗大道慢騎</h3>
+              <div class="day-kicker">DAY 3 · 2026/12/16 (三) · 🚗 南迴景點順遊 × 🚆 4537 次不拆車兩鐵</div>
+              <h3 class="day-title">南灣出發 → 9420・金崙・太麻里・臺東大學 → 14:23 兩鐵 → 池上慢騎</h3>
               <div class="badges">
-                <span class="badge">🚗 開車 ~2h15m</span>
+                <span class="badge">🚗 自駕順遊 09:00–13:45</span>
                 <span class="badge emerald">🅿️ 台東站上限 100 元/日</span>
-                <span class="badge">🚆 兩鐵區間車 51 分鐘</span>
+                <span class="badge amber">🚆 4537 次 14:23→15:15</span>
                 <span class="badge green">🛸 池上綠區爽飛 / 🔴 台東站禁</span>
               </div>
             </div>
@@ -1619,7 +1693,7 @@
               <div class="weather-main">
                 <span class="weather-ico">⛅</span>
                 <div class="weather-info">
-                  <strong>12/16 (三) 台東市／池上天候</strong><span class="weather-temp">17–25°C</span><br />
+                  <strong>12/16 (三) 南迴沿海／台東市／池上天候</strong><span class="weather-temp">17–25°C</span><br />
                   多雲偶有零星短暫雨，縱谷空曠田野風勢偏涼；早晚溫差明顯，傍晚騎伯朗大道務必加防風外套。
                 </div>
               </div>
@@ -1630,40 +1704,65 @@
             </div>
 
             <ul class="timeline">
-              <li><span class="tl-time">早餐考量</span><strong>⚠️ 日和灣居最早 07:30 用早餐</strong>！南灣開車至台東火車站約 <strong>123.5 km（約 2 小時 20 分）</strong>＋停車買兩鐵票緩衝 40 分＝預留 3 小時。若要悠閒吃完飯店早餐，建議選搭 <strong>14:23 的 4537 次區間車</strong>（想搶 10:00 的 4521 次則須 06:45–07:00 提早退房外帶早餐）。</li>
-              <li><span class="tl-time">悠閒推薦</span><strong>07:30</strong> 日和灣居吃海景早餐 → <strong>10:00–10:30</strong> 退房北上（沿途順逛多良車站／台東吃午餐）→ <strong>13:30</strong> 停妥台東火車站（A/B/D 區每日上限 100 元，3 天 300 元）→ 搭 <strong>4537 次（14:23→15:15 到池上）</strong>！</li>
-              <li><span class="tl-time">早鳥選項</span><strong>06:45–07:00</strong> 提早出發 → <strong>09:20</strong> 停妥台東站 → 搭 <strong>4521 次（10:00→10:51 到池上）</strong>，中午吃池上便當＋下午完整慢騎 15–20km。</li>
-              <li><span class="tl-time">池上慢騎</span>把登山鞋／登山杖鎖在台東站汽車上！直接騎進 <strong>米之頌民宿</strong>（距伯朗大道僅 1km！）放輕裝 → 慢騎<strong>伯朗大道 → 天堂路 → 金城武樹 → 大坡池</strong>（16:00 夕陽光線最美，日落約 17:15）。</li>
+              <li><span class="tl-time">07:30</span><strong>日和灣居</strong>悠閒享用海景早餐（最早供餐 07:30），整理行李將單車裝妥上車。</li>
+              <li><span class="tl-time">09:00</span><strong>準時退房從南灣出發</strong>，經台 26 線接台 9 線南迴改北上台東（至大武實駕約 1h15m–1h25m）。</li>
+              <li><span class="tl-time">10:20</span>抵達<strong>大武 9420 濱海休憩區</strong>（台 9 線 420K），拍「9420」地標與太平洋海景、上洗手間，<strong>停留 10–15 分鐘</strong>（10:35 出發）。<a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A69420%E6%BF%B1%E6%B5%B7%E4%BC%91%E6%86%A9%E5%8D%80+%E5%8F%B0%E6%9D%B1%E5%A4%A7%E6%AD%A6&travelmode=driving" target="_blank" rel="noopener">📍 導航 ↗</a></li>
+              <li><span class="tl-time">10:55</span>抵達<strong>金崙部落</strong>（大武開車約 20–25 分）：<strong>強烈建議 11:00 準時衝第一輪吃鼎倫牛肉麵</strong>（週三營業 11:00–14:15，對面有專屬停車場，現場抽號免久候！）＋順訪<strong>金崙聖若瑟天主堂（黑教堂）</strong>（排灣族石板陶甕建築；宗教場所請保持安靜、避開拖鞋背心短褲、勿開閃光燈），<strong>合計停留約 60 分鐘</strong>（12:00 離開）。<a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E9%BC%8E%E5%80%AB%E7%89%9B%E8%82%89%E9%BA%B5+%E5%8F%B0%E6%9D%B1%E9%87%91%E5%B4%99&travelmode=driving" target="_blank" rel="noopener">🍜 鼎倫 ↗</a><a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E9%87%91%E5%B4%99%E8%81%96%E8%8B%A5%E7%91%9F%E5%A4%A9%E4%B8%BB%E5%A0%82+%E5%8F%B0%E6%9D%B1%E5%A4%AA%E9%BA%BB%E9%87%8C&travelmode=driving" target="_blank" rel="noopener">⛪ 黑教堂 ↗</a></li>
+              <li><span class="tl-time">12:18</span>抵達<strong>太麻里快閃拍照（以下二選一，停留 15 分鐘）</strong>：<br />
+                • <strong>選項 A：太麻里櫻木花道平交道</strong>（金崙開 15–18 分；需轉入車站旁巷弄）。<a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%AA%E9%BA%BB%E9%87%8C%E5%B9%B3%E4%BA%A4%E9%81%93+%E6%AB%BB%E6%9C%A8%E8%8A%B1%E9%81%93&travelmode=driving" target="_blank" rel="noopener">🛤️ 導航 ↗</a><br />
+                • <strong>選項 B：華源椰林大道</strong>（金崙開 22–25 分；就在台 9 線旁最順路好停，拍完去臺東大學只要 12 分！）。<a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E8%8F%AF%E6%BA%90%E6%A4%B0%E6%9E%97%E5%A4%A7%E9%81%93+%E5%8F%B0%E6%9D%B1%E5%A4%AA%E9%BA%BB%E9%87%8C&travelmode=driving" target="_blank" rel="noopener">🌴 導航 ↗</a>
+              </li>
+              <li><span class="tl-time">12:55</span>抵達<strong>國立臺東大學圖書資訊館（知本校區）</strong>：入校清潔費 30 元/車，拍世界級綠色金字塔建築與靜心湖倒影，<strong>停留 30 分鐘，13:25 準時發車離開！</strong><a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E8%B3%87%E8%A8%8A%E9%A4%A8+%E7%9F%A5%E6%9C%AC&travelmode=driving" target="_blank" rel="noopener">🏛️ 導航 ↗</a></li>
+              <li><span class="tl-time">13:45</span><strong>抵達臺東火車站公有停車場</strong>（知本校區開車約 20–25 分；A/B/D 區每日上限 100 元，連停 3 天 300 元）。<strong>留足 35–40 分鐘</strong>從容停車、卸 2 台電輔車、將登山鞋與裝備鎖車上，並於 <strong>14:03 前至人工窗口買妥兩鐵單車票</strong>（46 元/車）。<a class="tl-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=22.7932,121.1232&travelmode=driving" target="_blank" rel="noopener">🅿️ 導航 ↗</a></li>
+              <li><span class="tl-time">14:23</span>搭乘台鐵 <strong>4537 次區間車（不拆車兩鐵人車同行）</strong>出發 → <strong>15:15 準時抵達池上站</strong>！</li>
+              <li><span class="tl-time">15:30</span>直接騎進 <strong>米之頌民宿</strong>（距伯朗大道僅 1km）Check-in 放輕裝 → 趁 16:00 黃金夕陽慢騎<strong>大坡池 → 伯朗大道 → 天堂路 → 金城武樹</strong>（日落約 17:15，約 1.5h 剛好！）。</li>
               <li><span class="tl-time">晚上必做</span>池上市區晚餐（福原豆腐店、大池豆皮店、池上飯包），<strong>把每人 2 顆電池（共 4 顆）全部充飽 100%！</strong></li>
             </ul>
 
             <div class="day-side">
+              <div class="callout danger">
+                <div class="callout-title">⏱️ 絕對不誤點・趕火車防呆鐵律</div>
+                • <strong>兩鐵人工買票底線</strong>：14:23 開車，不拆車單車票須走人工窗口（建議開車前 20 分＝<strong>14:03 前</strong>買好進站），加上停車卸 2 台車，<strong>13:45 前必到台東車站</strong>！<br />
+                • <strong>現場停損點</strong>：<strong>13:25 必須離開臺東大學</strong>；若當天鼎倫牛肉麵排隊超過預期、導致 <strong>13:00 還沒進臺東大學</strong>，請果斷跳過東大（或快閃 15 分）直奔火車站！<br />
+                • <strong>最後備案</strong>：萬一真的錯過 4537 次，下一班可載車為 <strong>4031 次區間快（15:50→16:37）</strong>。
+              </div>
+
+              <div class="route-stops-box">
+                <div class="route-stops-title">🗺️ Day 3 逐站 Google Maps 一鍵導航</div>
+                <div class="route-stops-grid">
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%AD%A69420%E6%BF%B1%E6%B5%B7%E4%BC%91%E6%86%A9%E5%8D%80+%E5%8F%B0%E6%9D%B1%E5%A4%A7%E6%AD%A6&travelmode=driving" target="_blank" rel="noopener">1️⃣ 大武 9420 休憩區</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E9%BC%8E%E5%80%AB%E7%89%9B%E8%82%89%E9%BA%B5+%E5%8F%B0%E6%9D%B1%E9%87%91%E5%B4%99&travelmode=driving" target="_blank" rel="noopener">2️⃣A 金崙鼎倫牛肉麵</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E9%87%91%E5%B4%99%E8%81%96%E8%8B%A5%E7%91%9F%E5%A4%A9%E4%B8%BB%E5%A0%82+%E5%8F%B0%E6%9D%B1%E5%A4%AA%E9%BA%BB%E9%87%8C&travelmode=driving" target="_blank" rel="noopener">2️⃣B 金崙黑教堂</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%AA%E9%BA%BB%E9%87%8C%E5%B9%B3%E4%BA%A4%E9%81%93+%E6%AB%BB%E6%9C%A8%E8%8A%B1%E9%81%93&travelmode=driving" target="_blank" rel="noopener">3️⃣A 櫻木花道平交道</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E8%8F%AF%E6%BA%90%E6%A4%B0%E6%9E%97%E5%A4%A7%E9%81%93+%E5%8F%B0%E6%9D%B1%E5%A4%AA%E9%BA%BB%E9%87%8C&travelmode=driving" target="_blank" rel="noopener">3️⃣B 華源椰林大道</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E8%B3%87%E8%A8%8A%E9%A4%A8+%E7%9F%A5%E6%9C%AC&travelmode=driving" target="_blank" rel="noopener">4️⃣ 臺東大學圖資館</a>
+                  <a class="route-stop-btn full" href="https://www.google.com/maps/dir/?api=1&destination=22.7932,121.1232&travelmode=driving" target="_blank" rel="noopener">5️⃣ 終點：臺東火車站公有停車場（13:45 前必到）</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E5%92%8C%E7%81%A3%E5%B1%85+Sunshine+Liv+%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5&destination=22.7932,121.1232&waypoints=%E5%A4%A7%E6%AD%A69420%E6%BF%B1%E6%B5%B7%E4%BC%91%E6%86%A9%E5%8D%80|%E9%BC%8E%E5%80%AB%E7%89%9B%E8%82%89%E9%BA%B5+%E5%8F%B0%E6%9D%B1|%E5%A4%AA%E9%BA%BB%E9%87%8C%E5%B9%B3%E4%BA%A4%E9%81%93+%E6%AB%BB%E6%9C%A8%E8%8A%B1%E9%81%93|%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E8%B3%87%E8%A8%8A%E9%A4%A8&travelmode=driving" target="_blank" rel="noopener">🚗 全程串接（走平交道）</a>
+                  <a class="route-stop-btn" href="https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E5%92%8C%E7%81%A3%E5%B1%85+Sunshine+Liv+%E5%B1%8F%E6%9D%B1%E6%81%86%E6%98%A5&destination=22.7932,121.1232&waypoints=%E5%A4%A7%E6%AD%A69420%E6%BF%B1%E6%B5%B7%E4%BC%91%E6%86%A9%E5%8D%80|%E9%BC%8E%E5%80%AB%E7%89%9B%E8%82%89%E9%BA%B5+%E5%8F%B0%E6%9D%B1|%E8%8F%AF%E6%BA%90%E6%A4%B0%E6%9E%97%E5%A4%A7%E9%81%93+%E5%8F%B0%E6%9D%B1|%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E8%B3%87%E8%A8%8A%E9%A4%A8&travelmode=driving" target="_blank" rel="noopener">🚗 全程串接（走椰林道）</a>
+                </div>
+              </div>
+
               <div class="callout tip">
-                <div class="callout-title">🛸 DJI Neo 2 空拍主場（🔴 台東禁 → 🟢 池上爽飛）</div>
-                • <strong>🔴 台東火車站＆市區</strong>：志航基地＋豐年機場＋岩灣技訓所<strong>絕對禁飛紅區</strong>。<br />
+                <div class="callout-title">🛸 DJI Neo 2 空拍警戒（🔴 台東站禁 → 🟢 池上爽飛）</div>
+                • <strong>⚠️ 平交道／省道／臺東大學</strong>：切勿飛越鐵軌或台 9 線車道上方；臺東大學鄰近豐年機場限航帶邊緣，起飛前必查<a href="https://drone.caa.gov.tw/" target="_blank" rel="noopener">民航局空域圖 ↗</a>；<strong>臺東車站全面禁飛</strong>。<br />
                 • <strong>🟢 池上（伯朗大道、大坡池、天堂路）</strong>：<strong>綠區可飛！</strong>本趟最適合用 Neo 2 單車跟拍的黃金舞台（限高 120m、避開人群頭頂與電線）。
               </div>
               <div class="callout tip">
                 <div class="callout-title">🚆 12/16 (三) 臺東 → 池上「全日區間車／區間快」總表</div>
-                ⚠️ <strong>10:00～14:23 中間有 4 小時空檔！</strong> 臺東、池上皆兩鐵開放站；人刷悠遊卡、單車須至人工窗口買 5 折票（46 元/車），出發前以「台鐵 e 訂通」複核兩鐵標示。
+                已鎖定 <strong>4537 次（14:23 開）</strong>；臺東、池上皆兩鐵開放站，人刷悠遊卡、單車須至人工窗口買 5 折票（46 元/車），出發前以「台鐵 e 訂通」複核。
                 <table class="train-table">
                   <thead>
-                    <tr><th>車次</th><th>臺東開</th><th>池上到</th><th>最晚墾丁發</th></tr>
+                    <tr><th>車次</th><th>臺東開</th><th>池上到</th><th>備註</th></tr>
                   </thead>
                   <tbody>
-                    <tr><td>4519 區間</td><td class="num">07:20</td><td class="num">08:10</td><td>過早(僅參考)</td></tr>
-                    <tr><td><strong>4521 區間</strong></td><td class="num"><strong>10:00</strong></td><td class="num"><strong>10:51</strong></td><td><strong>07:00 (早鳥推)</strong></td></tr>
-                    <tr><td><strong>4537 區間</strong></td><td class="num"><strong>14:23</strong></td><td class="num"><strong>15:15</strong></td><td><strong>11:20 (悠閒推)</strong></td></tr>
-                    <tr><td>4031 區間快</td><td class="num">15:50</td><td class="num">16:37</td><td>12:50 (平日開)</td></tr>
-                    <tr><td>4547 區間</td><td class="num">16:49</td><td class="num">18:05</td><td>13:45</td></tr>
-                    <tr><td>4041 區間快</td><td class="num">18:04</td><td class="num">19:14</td><td>15:00</td></tr>
-                    <tr><td>4553 區間</td><td class="num">19:13</td><td class="num">20:10</td><td>16:10</td></tr>
+                    <tr><td>4521 區間</td><td class="num">10:00</td><td class="num">10:51</td><td>早鳥班次</td></tr>
+                    <tr><td><strong>4537 區間 ⭐</strong></td><td class="num"><strong>14:23</strong></td><td class="num"><strong>15:15</strong></td><td><strong>已選定主力</strong></td></tr>
+                    <tr><td>4031 區間快</td><td class="num">15:50</td><td class="num">16:37</td><td>最後備案(平日)</td></tr>
+                    <tr><td>4547 區間</td><td class="num">16:49</td><td class="num">18:05</td><td>天黑僅參考</td></tr>
+                    <tr><td>4041 區間快</td><td class="num">18:04</td><td class="num">19:14</td><td>夜間僅參考</td></tr>
                   </tbody>
                 </table>
               </div>
-              <a class="action-btn" href="https://www.google.com/maps/dir/?api=1&origin=21.9585,120.7647&destination=22.7932,121.1232&travelmode=driving" target="_blank" rel="noopener">
-                🚗 Google Maps 導航｜墾丁 → 台東火車站停車場
-              </a>
               <a class="action-btn gpx" href="https://www.google.com/maps/dir/?api=1&origin=23.1261,121.2194&destination=23.1261,121.2194&waypoints=23.1189,121.2298|23.0975,121.2156&travelmode=bicycling" target="_blank" rel="noopener">
                 🚴 Google Maps 導航｜池上車站 → 大坡池 → 伯朗大道
               </a>
@@ -1874,7 +1973,6 @@
         </div>
       </div>
     </section>
-    </section>
 
     <!-- Section 4: GPX, Rail & Subsidy Playbook -->
     <section id="playbook">
@@ -1900,7 +1998,7 @@
           <ul>
             <li><strong>台東火車站停車</strong>：公有路外停車場（A/B/D 區）<strong>每日上限 100 元</strong>（12/16–12/18 共 300 元），把登山鞋、登山杖與換洗衣物全鎖車上，騎花東極輕裝！</li>
             <li><strong>不拆車兩鐵買票</strong>：開車前 20 分鐘至人工窗口買單車票（5 折 46 元/車），不能直接逼卡推車進站；電輔車進站須<strong>關閉電源</strong>（並依規定配合拆電池）。</li>
-            <li><strong>班次鎖定</strong>：<strong>4521 次（10:00→10:51）</strong>或 <strong>4537 次（14:23→15:15）</strong>，出發前再用「台鐵 e 訂通 App」複核一次。</li>
+            <li><strong>班次鎖定</strong>：已選定 <strong>4537 次（14:23→15:15）</strong>（備案 4031 次 15:50→16:37），務必 13:45 前抵達台東站停車卸車買票，出發前以「台鐵 e 訂通 App」複核一次。</li>
           </ul>
         </div>
 
@@ -2017,7 +2115,7 @@
       <a href="https://tip.railway.gov.tw/" target="_blank" rel="noopener">台鐵即時時刻表</a>
       <a href="https://taiwanstay.net.tw/" target="_blank" rel="noopener">台灣旅宿網</a>
     </div>
-    <p>2026 南國山海 × 花東電輔單車 5 天 4 夜 · 最終訂房定案更新：2026/12/11 · 祝暖陽順風、平安玩得盡興！</p>
+    <p>2026 南國山海 × 花東電輔單車 5 天 4 夜 · Day 3 南迴順遊與導航更新：2026/12/11 · 祝暖陽順風、平安玩得盡興！</p>
   </footer>
 
   <!-- Mobile Bottom Navigation -->
